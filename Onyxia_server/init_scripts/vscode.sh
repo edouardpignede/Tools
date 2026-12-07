@@ -5,10 +5,10 @@ FULL_NAME="$1" # eg. "BETSAKA/training"
 SERV_FOLD="$2"
 PROJ_NAME="${FULL_NAME##*/}" 
 WORK_DIR="/home/onyxia/work/${PROJ_NAME}" 
-REPO_URL="https://${GIT_PERSONAL_ACCESS_TOKEN}@github.com/${FULL_NAME}.git" 
+# REPO_URL="https://${GIT_PERSONAL_ACCESS_TOKEN}@github.com/${FULL_NAME}.git" 
 
-# Clone git repo
-git clone "$REPO_URL" "$WORK_DIR"
+# # Clone git repo
+# git clone "$REPO_URL" "$WORK_DIR"
 
 # Copy files from s3
 mc cp -r "s3/${SERV_FOLD}/${PROJ_NAME}" /home/onyxia/work/
